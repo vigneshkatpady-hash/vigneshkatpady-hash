@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Vignesh Bangera 👋
 
-<!--
-**vigneshkatpady-hash/vigneshkatpady-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Fresh Graduate | 🤖 AI/ML, GenAI & API Enthusiast | 🚀 Automation Explorer
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+I am passionate about **AI/ML**, **Deep Learning**, **Generative AI**, and **API development**. Always eager to explore automation, LLMs, MLOps, and Docker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Top Skills & Technologies
+- **Languages & Frameworks:** Python, FastAPI, Tensorflow, Scikit-learn, Numpy, Pandas, SQL
+- **Tools:** Git & GitHub, Google Colab, n8n automation, Docker
+- **Specialties:** Machine Learning, Deep Learning, Generative AI, API Development
+
+## 📫 How to reach me
+- Email: vigneshkatpady@gmail.com
+
+- ## 🎉 Fun Facts
+- I love cracking jokes and having fun conversations — comedy is basically my second passion after tech! 😄
+- Always exploring new tech and tools 🚀
+- You'll often find me fishing on weekends, enjoying the calm 🎣
